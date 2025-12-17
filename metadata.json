@@ -1,0 +1,9 @@
+{
+  "name": "东里村可爱导游云游记",
+  "description": "一个采用粘土培乐多风格设计的东里村数字导游系统，内置AI智能导游小姐姐，提供红色景点、自然景观、人物志及自媒体动态的全方位交互体验。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
